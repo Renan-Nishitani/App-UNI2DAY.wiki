@@ -1,1 +1,1 @@
-WIKI APPUNI2DAY!
+WIKI aplicativo informativo sobre as 4 principais faculdades UNI2DAY!
