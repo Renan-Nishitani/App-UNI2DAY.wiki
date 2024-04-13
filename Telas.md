@@ -1,10 +1,10 @@
-## Aqui está sendo mostrado as telas do protótipo, além de especificar cada elemento que será utilizado e a navegação.
+Aqui está sendo mostrado as telas do protótipo, além de especificar cada elemento que será utilizado e a navegação.
 
 ## Widgets e Telas  
 
 ![telas](https://github.com/Renan-Nishitani/App-UNI2DAY/assets/166873368/8049ae2a-750d-4c89-94cb-1dbfb5568b99)
 
-## OBS: O botão de home é na verdade um IconButton!
+OBS: O botão de home é na verdade um IconButton!
 
 ## Explicação de cada Widget
 
