@@ -22,3 +22,8 @@ OBS: O botão de home é na verdade um IconButton!
 * Ao clicar em entrar (Tela 2 e 3) o usuário é redirecionado para a tela 1, sendo obrigado clicar na seta;
 * Na tela 4 ao clicar na tela da faculdade, é direcionado à suas respectivas telas. EX: da USP é direcionado pra tela 8;
 * Por fim, ao clicar no ícone de home é direcionado para a tela 4.
+
+
+## Possíveis Códigos
+
+Para iconButton
