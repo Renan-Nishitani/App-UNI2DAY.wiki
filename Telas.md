@@ -1,3 +1,21 @@
-Aqui está sendo mostrado as telas do protótipo, além de especificar cada elemento que será utilizado e a navegação.
+## Aqui está sendo mostrado as telas do protótipo, além de especificar cada elemento que será utilizado e a navegação.
 
-![telas](https://github.com/Renan-Nishitani/App-UNI2DAY/assets/166873368/ea27a0f2-1b0d-4cba-ae52-51fe7fc6aa14)
+## Widgets e Telas  
+
+![telas](https://github.com/Renan-Nishitani/App-UNI2DAY/assets/166873368/8049ae2a-750d-4c89-94cb-1dbfb5568b99)
+
+## Explicação de cada Widget
+
+1. **Image:** Widget de imagem, no qual especificamente usaremos _image.asset("")_
+2. **Text:** Wigdet de texto.
+3. **ElevatedButton:** Botão que ao clicar irá direcionado para outra tela.
+4. **IconButton:** Ícone com função de ao clicar direcionar para outra página.
+5. **Icon:** Já diz no nome, são ícones para fácil visualização do usuário.
+6. **Container:** Basicamente tentaremos usar esse widget para entrada e saída de dados dos usuários.
+
+##  OBS: MVP SERÁ AS 4 PRIMEIRAS TELAS
+
+## Mapa de navegação de telas
+* Da tela 1 é possível ir para tela 2 ao clicar em login, é possível ir para tela 3 ao clicar em cadastrar e tela 4 ao clicar no IconButton (seta).
+* Ao clicar em entrar (Tela 2 e 3) o usuário é redirecionado para a tela 1, sendo obrigado clicar na seta.
+* Na tela 4 ao clicar na tela da faculdade, é direcionado à suas respectivas telas. EX: da USP é direcionado pra tela 8.
