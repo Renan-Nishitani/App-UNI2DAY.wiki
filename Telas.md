@@ -26,4 +26,67 @@ OBS: O botão de home é na verdade um IconButton!
 
 ## Possíveis Códigos
 
-Para iconButton
+Para iconButton  
+ ```  
+child: IconButton(
+            icon: Icon(Icons.favorite),
+            onPressed: () {(Função a ser executada)},)    
+```
+   
+Para Image  
+```  
+ child: Image(  
+            image: AssetImage('caminho/para/sua/imagem.jpg'),  
+            width: 200, // largura desejada da imagem  
+            height: 200, // altura desejada da imagem  ) 
+
+```
+ 
+Para ElevatedButton
+```
+ElevatedButton(
+            onPressed: () { Função a ser executada) },)
+```
+
+Para Text
+```
+body: Center(
+  child: Text(
+            'Olá, mundo!',
+            style: TextStyle(
+              fontSize: 24, // tamanho da fonte
+              fontWeight: FontWeight.bold, // negrito
+              fontStyle: FontStyle.italic, // itálico
+              color: Colors.blue, // cor do texto
+            ),)
+```  
+
+Para Icon
+```
+body: Center(
+          child: Icon(
+            Icons.star, // Ícone desejado
+            size: 50, // tamanho do ícone
+            color: Colors.yellow, // cor do ícone
+          ),
+        )
+```
+
+Para container
+```
+ body: Center(
+          child: Container(
+            width: 200, // largura do container
+            height: 200, // altura do container
+            color: Colors.blue, // cor de fundo do container
+            child: Text(
+              'Conteúdo do Container',
+              style: TextStyle(
+                color: Colors.white, // cor do texto dentro do container
+                fontSize: 20, // tamanho do texto
+              ),
+            ),
+          ),
+``` 
+
+Vale lembrar que esses códigos são apenas exemplos de como podem ser usados, não necessariamente usaremos exatamente esses expostos.
