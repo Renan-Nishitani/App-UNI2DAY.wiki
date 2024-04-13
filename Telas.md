@@ -4,6 +4,8 @@
 
 ![telas](https://github.com/Renan-Nishitani/App-UNI2DAY/assets/166873368/8049ae2a-750d-4c89-94cb-1dbfb5568b99)
 
+## OBS: O botão de home é na verdade um IconButton!
+
 ## Explicação de cada Widget
 
 1. **Image:** Widget de imagem, no qual especificamente usaremos _image.asset("")_
@@ -16,6 +18,7 @@
 ##  OBS: MVP SERÁ AS 4 PRIMEIRAS TELAS
 
 ## Mapa de navegação de telas
-* Da tela 1 é possível ir para tela 2 ao clicar em login, é possível ir para tela 3 ao clicar em cadastrar e tela 4 ao clicar no IconButton (seta).
-* Ao clicar em entrar (Tela 2 e 3) o usuário é redirecionado para a tela 1, sendo obrigado clicar na seta.
-* Na tela 4 ao clicar na tela da faculdade, é direcionado à suas respectivas telas. EX: da USP é direcionado pra tela 8.
+* Da tela 1 é possível ir para tela 2 ao clicar em login, é possível ir para tela 3 ao clicar em cadastrar e tela 4 ao clicar no IconButton (seta);
+* Ao clicar em entrar (Tela 2 e 3) o usuário é redirecionado para a tela 1, sendo obrigado clicar na seta;
+* Na tela 4 ao clicar na tela da faculdade, é direcionado à suas respectivas telas. EX: da USP é direcionado pra tela 8;
+* Por fim, ao clicar no ícone de home é direcionado para a tela 4.
