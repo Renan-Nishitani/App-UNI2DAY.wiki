@@ -1,1 +1,1 @@
-Welcome to the App-UNI2DAY wiki!
+WIKI APPUNI2DAY!
