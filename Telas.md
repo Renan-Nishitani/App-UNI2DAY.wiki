@@ -15,7 +15,7 @@ OBS: O botão de home é na verdade um IconButton!
 5. **Icon:** Já diz no nome, são ícones para fácil visualização do usuário.
 6. **Container:** Basicamente tentaremos usar esse widget para entrada e saída de dados dos usuários.
 
-##  OBS: MVP SERÁ AS 4 PRIMEIRAS TELAS
+##  OBS: MVP SERÁ TELAS 4 e 5
 
 ## Mapa de navegação de telas
 * Da tela 1 é possível ir para tela 2 ao clicar em login, é possível ir para tela 3 ao clicar em cadastrar e tela 4 ao clicar no IconButton (seta);
