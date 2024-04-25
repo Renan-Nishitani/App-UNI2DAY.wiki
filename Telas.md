@@ -15,7 +15,7 @@ OBS: O botão de home é na verdade um IconButton!
 5. **Icon:** Já diz no nome, são ícones para fácil visualização do usuário.
 6. **Container:** Basicamente tentaremos usar esse widget para entrada e saída de dados dos usuários.
 
-##  OBS: MVP SERÁ TELAS 4 e 5
+##  OBS: MVP SERÁ TELAS 3,4 e home.
 
 ## Mapa de navegação de telas
 * Da tela 1 é possível ir para tela 2 ao clicar em login, é possível ir para tela 3 ao clicar em cadastrar e tela 4 ao clicar no IconButton (seta);
@@ -88,5 +88,69 @@ Para Container
             ),
           ),
 ``` 
+    
+Para Row
+```
 
+ Row(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    children: [
+                      GestureDetector(
+                        onTap: () {},
+                        child: Image.asset(
+                          'assets/unesp.jpg', // Caminho para a terceira imagem
+                          width: 200, // Largura da imagem
+                          height: 100, // Altura da imagem
+                        ),
+
+```
+
+Para Sized Box
+```
+ const SizedBox(
+                width:
+               20),
+```
+
+Para bottomNavigatorbar
+```
+bottomNavigationBar: Container(
+          color: const Color(0xff172a3a), // Cor igual a da AppBar
+          padding: const EdgeInsets.all(20.0),
+          child: IconButton(
+            icon: const Icon(
+              home,
+              color: Colors.white,
+              size: 36.0, // Tamanho do ícone
+            ),
+```
+
+Para widgetbuild  
+```
+Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('Faculdade 1'),
+      ),
+```
+
+Para margem
+```
+margin: const EdgeInsets.only(
+                          bottom: 80.0, left: 300.0), // Margem do texto
+                      child: const Text(
+                        '  Ver Mais:',
+                        style: TextStyle(
+                          fontSize: 18,
+                          color: Colors.white,
+                        ),
+```
+
+Para appbar
+```
+ return Scaffold(
+      appBar: AppBar(
+        backgroundColor: const Color(0xff05376b), // Cor de fundo da AppBar
+      ),
+```
 Vale lembrar que esses códigos são apenas exemplos de como podem ser usados, não necessariamente usaremos exatamente esses expostos.
