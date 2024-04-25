@@ -15,7 +15,7 @@ OBS: O botão de home é na verdade um IconButton!
 5. **Icon:** Já diz no nome, são ícones para fácil visualização do usuário.
 6. **Container:** Basicamente tentaremos usar esse widget para entrada e saída de dados dos usuários.
 
-##  OBS: MVP SERÁ TELAS 3,4 e home.
+##  OBS: MVP SERÁ TELAS 3,4 E HOME.
 
 ## Mapa de navegação de telas
 * Da tela 1 é possível ir para tela 2 ao clicar em login, é possível ir para tela 3 ao clicar em cadastrar e tela 4 ao clicar no IconButton (seta);
@@ -112,7 +112,7 @@ Para Sized Box
                20),
 ```
 
-Para bottomNavigatorbar
+Para BottomNavigatorbar
 ```
 bottomNavigationBar: Container(
           color: const Color(0xff172a3a), // Cor igual a da AppBar
@@ -125,7 +125,7 @@ bottomNavigationBar: Container(
             ),
 ```
 
-Para widgetbuild  
+Para Widgetbuild  
 ```
 Widget build(BuildContext context) {
     return Scaffold(
@@ -134,7 +134,7 @@ Widget build(BuildContext context) {
       ),
 ```
 
-Para margem
+Para Margem
 ```
 margin: const EdgeInsets.only(
                           bottom: 80.0, left: 300.0), // Margem do texto
@@ -146,7 +146,7 @@ margin: const EdgeInsets.only(
                         ),
 ```
 
-Para appbar
+Para Appbar
 ```
  return Scaffold(
       appBar: AppBar(
