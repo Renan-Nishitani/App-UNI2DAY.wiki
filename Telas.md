@@ -24,7 +24,7 @@ OBS: O botão de home é na verdade um IconButton!
 * Por fim, ao clicar no ícone de home é direcionado para a tela 4.
 
 
-## Possíveis Códigos
+## Códigos Usados
 
 Para iconButton  
  ```  
